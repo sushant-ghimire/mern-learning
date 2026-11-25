@@ -32,5 +32,5 @@ const productSchema = new Schema({
 
 )
 
-const productModel = mongoose.model("product",productSchema);
-module.exports = productModel;
+const productModels = mongoose.model("product",productSchema);
+module.exports = productModels;

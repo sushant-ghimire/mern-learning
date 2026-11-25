@@ -1,10 +1,11 @@
 const {Sequelize} = require("sequelize");  
 const authRouter = require("../route/user.route");
+const { DB_NAME, DB_USERNAME, DB_PASSWORD, DB_HOST, DB_PORT } = require("./env");
  
- const postgres =  new Sequelize("postgres","postgres","postgres",{  //(date base name, username, password)
-    host: "localhost",
+ const postgres =  new Sequelize(DB_NAME,DB_USERNAME,DB_PASSWORD,{  //(date base name, username, password)
+    host:DB_HOST,
     dialect: "postgres",  // database ko name
-    port :5432,
+    port :DB_PORT,
     logging: false
  });
 

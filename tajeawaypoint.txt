@@ -64,3 +64,42 @@ findByIdAndUpdate()
 delete()
 
 
+# refreshToken
+
+message,
+accessToken, -> 1hr 
+refreshToken -> 30d 
+
+
+JWT -> payload, secretKey , expiryTime
+
+payload{
+    id,
+    name,
+    type =
+}
+
+
+//login accessToken - 1PM (12-1)
+
+accessToken -111
+refreshToken - 222
+
+/auth/me -> isAuthenticated
+token - req.headers.authorization
+id - decode -> // findById
+
+200 , 401
+
+if(status === 401)
+
+// cookies aT - 111, refreshToken - 222
+
+/auth/refresh-token
+refreshToken - req.body.refreshToken
+jwt.verify - 
+
+accessToken, - 1-2 - 2PM - 333
+refreshToken, 30d - 444
+
+response 
